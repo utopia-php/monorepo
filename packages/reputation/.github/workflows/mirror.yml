@@ -12,6 +12,6 @@ permissions:
 
 jobs:
   redirect:
-    uses: utopia-php/monorepo/.github/workflows/mirror-redirect.yml@main
+    uses: utopia-php/monorepo/.github/workflows/mirror-redirect.yml@b73bf0d77b1c2c828e53ac154e81b42404b1baa5 # main
     with:
       package: reputation
