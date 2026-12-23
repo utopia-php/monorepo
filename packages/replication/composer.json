@@ -31,7 +31,10 @@
     },
     "scripts": {
         "test": "phpunit --testsuite unit",
-        "test:e2e": "phpunit --testsuite e2e"
+        "test:e2e": [
+            "REPLICATION_TEST_PORT=13306 phpunit --testsuite e2e",
+            "REPLICATION_TEST_PORT=13307 phpunit --testsuite e2e"
+        ]
     },
     "config": {
         "platform": {

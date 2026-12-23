@@ -108,7 +108,7 @@ foreach ($source->events() as $event) {
 
 ## Scope
 
-Deliberately minimal: MySQL 8, ROW-format binlog, and the event types needed for
+Deliberately minimal: MySQL 8 and 26, ROW-format binlog, and the event types needed for
 CDC (TABLE_MAP, WRITE/UPDATE/DELETE_ROWS, GTID, ROTATE, XID). JSON column values
 are skipped (bytes advanced, not decoded). Column names come from FULL row
 metadata when available, otherwise from a single cached `INFORMATION_SCHEMA`
@@ -119,8 +119,8 @@ lookup per table.
 ```bash
 composer test        # unit (pure decoders — no server needed)
 docker compose up -d --wait
-composer test:e2e    # against a real MySQL 8 (basic CRUD, >16MiB rows,
-                     # caching_sha2 full-auth, TLS)
+composer test:e2e    # against real MySQL 8.0 and 26.7 servers (basic CRUD,
+                     # >16MiB rows, caching_sha2 full-auth, TLS)
 ```
 
 ## Copyright and license
