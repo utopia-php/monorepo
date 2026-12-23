@@ -12,7 +12,7 @@ use Utopia\Replication\Change;
 use Utopia\Replication\Source\MySQL;
 
 /**
- * Integration tests for the MySQL binlog reader against a live MySQL 8.
+ * Integration tests for the MySQL binlog reader against live MySQL servers.
  *
  * Opt-in: skipped unless REPLICATION_TEST_HOST is set. The test self-configures
  * the server (GTID + FULL row metadata), so the connecting user must have
